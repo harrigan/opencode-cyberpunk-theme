@@ -2,7 +2,7 @@
 
 ![Screenshot](assets/screenshot.png)
 
-A dark theme for Opencode inspired by the a [Cyberpunk
+A dark theme for Opencode inspired by the [Cyberpunk
 Theme](https://github.com/n3mo/cyberpunk-theme.el) for Emacs.
 
 ## Installation
@@ -18,16 +18,16 @@ mkdir -p ~/.config/opencode/themes
 2. Download the theme file:
 
 ```bash
-curl -o ~/.config/opencode/themes/cyberpunk.json https://raw.githubusercontent.com/harrigan/opencode-cyberpunk-theme/main/.opencode/themes/cyberpunk.json
+curl -o ~/.config/opencode/themes/cyberpunk.json https://raw.githubusercontent.com/harrigan/opencode-cyberpunk-theme/master/.opencode/themes/cyberpunk.json
 ```
 
 That's it!
 
 ## Usage
 
-### Using the theme
+### Using the Theme
 
-Open Opencode and type `/theme` and select `cyberpunk`
+Open Opencode and type `/theme` and select `cyberpunk`.
 
 Or, add it to your `opencode.json` config:
 
